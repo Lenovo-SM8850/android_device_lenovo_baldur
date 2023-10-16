@@ -3,6 +3,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+TARGET_IS_TABLET := true
+
 DEVICE_PATH := $(LOCAL_PATH)
 
 # AAPT
