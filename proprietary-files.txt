@@ -329,6 +329,7 @@ vendor/lib64/libmmfp.so
 vendor/lib64/libqll.so
 vendor/lib64/libqllengine.so
 vendor/lib64/rfs/dsp/libqsegnetengine_dsp_skel.so
+vendor/lib64/rfs/dsp/libvpp_frc.so
 
 # Firmware / Security
 vendor/bin/hw/android.hardware.security.onekeymint-service-qti
@@ -374,6 +375,7 @@ vendor/lib64/vendor.qti.gnss-service.so
 vendor/bin/init.qti.media.sh
 vendor/lib64/libqc2vppfilter.so
 vendor/lib64/libvideooptfeature.so
+vendor/lib64/rfs/dsp/libvpp_gfrc_networks.so
 vendor/lib64/rfs/dsp/libvpp_svc_skel.so
 
 # Media / Video
@@ -418,6 +420,7 @@ vendor/lib64/libQnnNetRunDirectV81Skel.so
 vendor/lib64/libqfdservice.so
 vendor/lib64/rfs/dsp/libnsp_ipc_cdsp_skel.so
 vendor/lib64/rfs/dsp/libnspextensioncopyprovider.so
+vendor/lib64/rfs/dsp/libnspextensionfrcprovider.so
 vendor/lib64/rfs/dsp/libnspextensiongenericqnnprovider.so
 vendor/lib64/rfs/dsp/libnspextensionsuperresolutionprovider.so
 vendor/lib64/rfs/dsp/libsvdsp.so
