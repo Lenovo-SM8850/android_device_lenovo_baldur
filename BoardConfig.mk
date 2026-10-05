@@ -14,6 +14,9 @@ TARGET_OTA_ASSERT_DEVICE := baldur,TB323FU
 # Display
 TARGET_SCREEN_DENSITY := 440
 
+# Kernel
+BOOT_KERNEL_MODULES += mbhc_dlkm.ko
+
 # Kernel modules
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(filter-out hq_ptn3222_repeater.ko usb_f_rndis.ko,$(BOARD_VENDOR_KERNEL_MODULES_LOAD))
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),haptic.ko,\
