@@ -54,24 +54,6 @@ on property:vendor.display.lcd_density=640
 on property:sys.RemotelyProvisionedKey.fetch.completed=1
     setprop ro.odm.lenovo.attestationkey ${sys.RemotelyProvisionedKey.fetch.completed}
 
-on property:debug.zui.antutu_status=1
-   setprop sys.ui.perfmode.enable 1
-
-on property:debug.zui.antutu_status=2
-   setprop sys.ui.perfmode.enable 1
-
-on property:debug.zui.antutu_status=3
-   setprop sys.ui.perfmode.enable 1
-
-on property:debug.zui.antutu_status=4
-   setprop sys.ui.perfmode.enable 1
-
-on property:debug.zui.antutu_status=0
-   setprop sys.ui.perfmode.enable 1
-
-on property:debug.zui.antutu_status=-1
-   setprop sys.ui.perfmode.enable 0
-
 service setwlansardsi0 /vendor/bin/setwlansardsi0.sh
     disabled
     user root
