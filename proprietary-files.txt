@@ -251,18 +251,6 @@ vendor/lib64/libqllengine.so
 # DSP modules
 vendor/lib64/rfs/dsp/libqsegnetengine_dsp_skel.so
 
-# Face unlock
-vendor/bin/hw/android.hardware.biometrics.face@4.0-service.face
-vendor/firmware/arcface_ta.b00
-vendor/firmware/arcface_ta.b01
-vendor/firmware/arcface_ta.b03
-vendor/firmware/arcface_ta.b04
-vendor/firmware/arcface_ta.b05
-vendor/firmware/arcface_ta.b06
-vendor/firmware/arcface_ta.b07
-vendor/firmware/arcface_ta.b08
-vendor/firmware/arcface_ta.mdt
-
 # Security
 vendor/bin/hlosminkdaemon
 vendor/bin/hw/android.hardware.gatekeeper-rust-service-qti
