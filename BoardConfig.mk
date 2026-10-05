@@ -77,3 +77,6 @@ TARGET_RECOVERY_UI_MAX_BRIGHTNESS_FILE := /sys/class/backlight/panel0-backlight/
 # Verified Boot
 BOARD_AVB_BOOT_ROLLBACK_INDEX := 1749081600
 BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX := 1780617600
+
+# Include the proprietary files BoardConfig.
+include vendor/lenovo/baldur/BoardConfigVendor.mk
