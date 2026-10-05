@@ -48,6 +48,10 @@ PRODUCT_PACKAGES += \
     init.baldur.rc \
     ueventd.baldur.rc
 
+# Overlays
+PRODUCT_PACKAGES += \
+    FrameworksResTargetBaldur
+
 # Perf
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/perf/perfconfigstore.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/perfconfigstore.xml \
