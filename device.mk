@@ -10,6 +10,10 @@ DEVICE_PATH := $(LOCAL_PATH)
 # AAPT
 PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 
+# Init
+PRODUCT_PACKAGES += \
+    init.baldur.rc
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
