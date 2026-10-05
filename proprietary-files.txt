@@ -250,6 +250,7 @@ vendor/lib64/libqllengine.so
 
 # DSP modules
 vendor/lib64/rfs/dsp/libqsegnetengine_dsp_skel.so
+vendor/lib64/rfs/dsp/libvpp_frc.so
 
 # Security
 vendor/bin/hlosminkdaemon
@@ -299,6 +300,7 @@ vendor/etc/media_codecs_performance_canoe_v1_vendor.xml
 vendor/etc/media_codecs_performance_canoe_v2.xml
 vendor/lib64/libqc2vppfilter.so
 vendor/lib64/libvideooptfeature.so
+vendor/lib64/rfs/dsp/libvpp_gfrc_networks.so
 vendor/lib64/rfs/dsp/libvpp_svc_skel.so
 
 # Media configs
@@ -328,6 +330,7 @@ vendor/lib64/libQnnNetRunDirectV81Skel.so
 vendor/lib64/libqfdservice.so
 vendor/lib64/rfs/dsp/libnsp_ipc_cdsp_skel.so
 vendor/lib64/rfs/dsp/libnspextensioncopyprovider.so
+vendor/lib64/rfs/dsp/libnspextensionfrcprovider.so
 vendor/lib64/rfs/dsp/libnspextensiongenericqnnprovider.so
 vendor/lib64/rfs/dsp/libnspextensionsuperresolutionprovider.so
 vendor/lib64/rfs/dsp/libsvdsp.so
