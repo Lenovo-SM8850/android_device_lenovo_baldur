@@ -15,6 +15,11 @@ PRODUCT_PACKAGES += \
     init.baldur.rc \
     ueventd.baldur.rc
 
+# Recovery
+# Recovery touch requires Novatek firmware in the direct search path.
+PRODUCT_COPY_FILES += \
+    vendor/lenovo/baldur/proprietary/vendor/firmware/novatek_ts_fw.bin:$(TARGET_COPY_OUT_RECOVERY)/root/lib/firmware/novatek_ts_fw.bin
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
