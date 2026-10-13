@@ -27,3 +27,20 @@ prebuilt_first_stage_ramdisk {
     vendor_ramdisk: true,
     install_in_root: true,
 }
+
+prebuilt_etc {
+    name: "ueventd.baldur.rc",
+    filename: "ueventd.rc",
+    src: ":ueventd.baldur.rules",
+    device_specific: true,
+}
+
+genrule {
+    name: "ueventd.baldur.rules",
+    srcs: [
+        "ueventd.baldur.rc",
+        "//device/lenovo/sm8850-common:ueventd.lenovo.rc",
+    ],
+    out: ["ueventd.rc"],
+    cmd: "cat $(in) > $(out)",
+}
