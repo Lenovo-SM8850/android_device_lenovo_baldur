@@ -12,7 +12,8 @@ PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 
 # Init
 PRODUCT_PACKAGES += \
-    init.baldur.rc
+    init.baldur.rc \
+    ueventd.baldur.rc
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
