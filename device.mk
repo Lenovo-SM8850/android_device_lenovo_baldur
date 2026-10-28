@@ -25,6 +25,10 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/clstc_config_library.xml:$(TARGET_COPY_OUT_VENDOR)/etc/clstc_config_library.xml \
     $(LOCAL_PATH)/configs/display/display_id_4630946261688083603.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946261688083603.xml
 
+# Game performance
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/gameperf/gameperf.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gameperf.xml
+
 # Init
 PRODUCT_PACKAGES += \
     init.baldur.lcd.rc \
