@@ -81,7 +81,7 @@ BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 
 # Verified Boot
 BOARD_AVB_BOOT_ROLLBACK_INDEX := 1749081600
-BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX := 1785888000
+BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX := 1788566400
 
 # Include the proprietary files BoardConfig.
 include vendor/lenovo/baldur/BoardConfigVendor.mk
