@@ -35,8 +35,6 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$
     spk_id_dlkm.ko)
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),btpower.ko,\
     hdmi_dlkm.ko)
-BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),qcedev-mod_dlkm.ko,\
-    nxp-nci.ko)
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD),qcom_llcc_pmu.ko,\
     nvmem_qfprom.ko)
 BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(filter-out hq_ptn3222_repeater.ko nvmem_qfprom.ko wcd_usbss_i2c.ko usb_f_rndis.ko hdcp_qseecom_dlkm.ko mac80211.ko smmu_proxy_dlkm.ko tmecom-intf_dlkm.ko tz_log_dlkm.ko,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD))
