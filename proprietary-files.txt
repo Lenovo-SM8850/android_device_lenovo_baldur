@@ -443,9 +443,6 @@ vendor/lib64/rfs/dsp/libnspextensiongenericqnnprovider.so
 vendor/lib64/rfs/dsp/libnspextensionsuperresolutionprovider.so
 vendor/lib64/rfs/dsp/libsvdsp.so
 
-# NFC
-vendor/lib64/libsn300u_fw.so
-
 # Performance
 vendor/etc/init/init.qccvendor.rc
 vendor/etc/init/vendor.qsap.mpamsvc.rc
