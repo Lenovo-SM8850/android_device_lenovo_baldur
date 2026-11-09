@@ -78,6 +78,11 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     LenovoTouchResTargetBaldur
 
+$(call soong_config_set_bool,lenovotouchpolicy,report_threshold_text,true)
+$(call soong_config_set_bool,lenovotouchpolicy,game_edge_text,true)
+$(call soong_config_set,lenovotouchpolicy,support_pen_linking,-1)
+$(call soong_config_set,lenovotouchpolicy,support_pen_session_off,0)
+
 # Inherit from the common OEM chipset makefile.
 $(call inherit-product, device/lenovo/sm8850-common/common.mk)
 
