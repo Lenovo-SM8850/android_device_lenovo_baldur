@@ -55,9 +55,9 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/power/powerhint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.xml
 
 # Recovery
-# Recovery touch requires Novatek firmware in the direct search path.
+# Recovery touch loads Novatek firmware through ueventd.
 PRODUCT_COPY_FILES += \
-    vendor/lenovo/baldur/proprietary/vendor/firmware/novatek_ts_fw.bin:$(TARGET_COPY_OUT_RECOVERY)/root/lib/firmware/novatek_ts_fw.bin
+    vendor/lenovo/baldur/proprietary/vendor/firmware/novatek_ts_fw.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/novatek_ts_fw.bin
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
