@@ -594,11 +594,6 @@ vendor/lib64/libvmfilexfer.so
 vendor/bin/wfdhdcphalservice
 
 # WLAN
-vendor/bin/setwlansardsi0.sh
-vendor/bin/setwlansardsi1.sh
-vendor/bin/setwlansardsi2.sh
-vendor/bin/setwlansardsi3.sh
-vendor/bin/setwlansardsi4.sh
 vendor/etc/wifi/kiwi_v2/WCNSS_qcom_cfg.ini
 vendor/etc/wifi/sar-vendor-cmd.xml
 vendor/etc/wifi/vendor_cmd.xml

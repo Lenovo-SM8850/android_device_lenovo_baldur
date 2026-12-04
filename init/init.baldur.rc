@@ -53,36 +53,6 @@ on property:vendor.display.lcd_density=640
 on property:sys.RemotelyProvisionedKey.fetch.completed=1
     setprop ro.odm.lenovo.attestationkey ${sys.RemotelyProvisionedKey.fetch.completed}
 
-service setwlansardsi0 /vendor/bin/setwlansardsi0.sh
-    disabled
-    user root
-    oneshot
-    group root root
-
-service setwlansardsi1 /vendor/bin/setwlansardsi1.sh
-    disabled
-    user root
-    oneshot
-    group root root
-
-service setwlansardsi2 /vendor/bin/setwlansardsi2.sh
-    disabled
-    user root
-    oneshot
-    group root root
-
-service setwlansardsi3 /vendor/bin/setwlansardsi3.sh
-    disabled
-    user root
-    oneshot
-    group root root
-
-service setwlansardsi4 /vendor/bin/setwlansardsi4.sh
-    disabled
-    user root
-    oneshot
-    group root root
-
 service profile_config_service /vendor/bin/profile_config_service.sh
      user root
      group root
