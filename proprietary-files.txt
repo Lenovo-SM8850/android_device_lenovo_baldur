@@ -386,9 +386,6 @@ vendor/lib64/liboemcrypto.so
 # GPU
 vendor/etc/permissions/android.software.vulkan.deqp.level.xml
 
-# Haptic HAL
-vendor/bin/hw/vendor.lenovo.hardware.vibrator_dual-service
-
 # Init
 vendor/etc/init/hexlpservice.rc
 vendor/etc/init/lowi-server.rc
