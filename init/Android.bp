@@ -55,6 +55,48 @@ sh_binary {
     vendor: true,
 }
 
+sh_binary {
+    name: "init.qcom.cabl.off.sh",
+    src: "init.qcom.cabl.off.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.qcom.cabl.sh",
+    src: "init.qcom.cabl.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.qcom.svi.off.sh",
+    src: "init.qcom.svi.off.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "init.qcom.svi.sh",
+    src: "init.qcom.svi.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "start_subsys.sh",
+    src: "start_subsys.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "system_dlkm_modprobe.sh",
+    src: "system_dlkm_modprobe.sh",
+    vendor: true,
+}
+
+sh_binary {
+    name: "vendor_modprobe.sh",
+    src: "vendor_modprobe.sh",
+    vendor: true,
+}
+
 
 genrule {
     name: "ueventd.baldur.rules",

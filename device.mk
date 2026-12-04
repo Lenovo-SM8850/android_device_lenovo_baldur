@@ -30,7 +30,14 @@ PRODUCT_PACKAGES += \
     init.baldur.lcd.rc \
     init.baldur.rc \
     init.kernel.post_boot-canoe_default_6_2.sh \
-    ueventd.baldur.rc
+    init.qcom.cabl.off.sh \
+    init.qcom.cabl.sh \
+    init.qcom.svi.off.sh \
+    init.qcom.svi.sh \
+    start_subsys.sh \
+    system_dlkm_modprobe.sh \
+    ueventd.baldur.rc \
+    vendor_modprobe.sh
 
 # Overlays
 PRODUCT_PACKAGES += \
