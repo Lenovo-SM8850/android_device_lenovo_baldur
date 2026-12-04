@@ -365,9 +365,6 @@ vendor/firmware/vpu40_2v_v1_unsigned.mbn
 # GPU
 vendor/etc/permissions/android.software.vulkan.deqp.level.xml
 
-# Haptic HAL
-vendor/bin/hw/vendor.lenovo.hardware.vibrator_dual-service
-
 # Init
 vendor/etc/init/hexlpservice.rc
 vendor/etc/init/lowi-server.rc
@@ -549,7 +546,6 @@ vendor/bin/avf_qcvm_manager
 vendor/bin/cnss-daemon
 vendor/bin/diag-router
 vendor/bin/hexlpservice
-vendor/bin/hw/vendor.qti.hardware.vibrator.service:vendor/bin/hw/vendor.qti.hardware.vibrator.service-lenovo
 vendor/bin/loadalgo
 vendor/bin/nvram_cc
 vendor/bin/port-bridge
@@ -559,7 +555,6 @@ vendor/bin/spdaemon
 vendor/bin/vendor_cmd_tool
 vendor/bin/wifi_qos_daemon
 vendor/bin/xtwifi-client
-vendor/etc/init/vendor.qti.hardware.vibrator.service.rc:vendor/etc/init/vendor.qti.hardware.vibrator.service-lenovo.rc
 vendor/etc/init/vendor.qti.qspmhal-service.rc
 vendor/etc/mmi/layout/main.xml
 vendor/etc/res/images/WQHD_1600_2560/charger/battery_fail.png
