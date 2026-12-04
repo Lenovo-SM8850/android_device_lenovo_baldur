@@ -392,7 +392,6 @@ vendor/bin/hw/vendor.lenovo.hardware.vibrator_dual-service
 # Init
 vendor/etc/init/hexlpservice.rc
 vendor/etc/init/lowi-server.rc
-vendor/etc/init/vendor.lenovo.hardware.touchscreen-service.rc
 vendor/etc/init/yepdiag.rc
 
 # LED aw22xxx
@@ -470,7 +469,6 @@ vendor/etc/ssg/ta_config.json
 vendor/etc/seccomp_policy/qwesd@2.0.policy
 
 # Platform runtime
-vendor/bin/hw/vendor.lenovo.hardware.touchscreen-service
 vendor/bin/hw/vendor.qti.MemHal-service
 vendor/bin/oemowninfo
 vendor/bin/profile_config_service.sh
