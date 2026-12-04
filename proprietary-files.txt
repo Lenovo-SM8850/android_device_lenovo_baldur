@@ -293,8 +293,6 @@ vendor/lib64/libhwliqinterface2.so
 vendor/lib64/libsiminputgenutil.so
 
 # Display
-vendor/bin/init.qcom.cabl.off.sh
-vendor/bin/init.qcom.cabl.sh
 vendor/lib64/libclstc_tm.so
 vendor/lib64/libdisplayqos.so
 vendor/lib64/libdpps.so
@@ -474,13 +472,9 @@ vendor/etc/seccomp_policy/qwesd@2.0.policy
 # Platform runtime
 vendor/bin/hw/vendor.lenovo.hardware.touchscreen-service
 vendor/bin/hw/vendor.qti.MemHal-service
-vendor/bin/init.qcom.svi.off.sh
-vendor/bin/init.qcom.svi.sh
 vendor/bin/oemowninfo
 vendor/bin/profile_config_service.sh
 vendor/bin/qwesd
-vendor/bin/system_dlkm_modprobe.sh
-vendor/bin/vendor_modprobe.sh
 vendor/lib64/libCsecClient.so
 vendor/lib64/libmfGhostDetection.so
 vendor/lib64/libprekill.so
@@ -567,7 +561,6 @@ vendor/bin/port-bridge
 vendor/bin/sec_nvm
 vendor/bin/shsusrd
 vendor/bin/spdaemon
-vendor/bin/start_subsys.sh
 vendor/bin/vendor_cmd_tool
 vendor/bin/wifi_qos_daemon
 vendor/bin/xtwifi-client
