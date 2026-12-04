@@ -410,7 +410,6 @@ vendor/bin/lowi-server
 vendor/lib64/vendor.qti.gnss-service.so
 
 # Media
-vendor/bin/init.qti.media.sh
 vendor/etc/media_codecs_performance_canoe_sku1_vendor.xml
 vendor/etc/media_codecs_performance_canoe_sku2_vendor.xml
 vendor/etc/media_codecs_performance_canoe_sku3.xml
@@ -475,7 +474,6 @@ vendor/etc/seccomp_policy/qwesd@2.0.policy
 # Platform runtime
 vendor/bin/hw/vendor.lenovo.hardware.touchscreen-service
 vendor/bin/hw/vendor.qti.MemHal-service
-vendor/bin/init.qcom.post_boot.sh
 vendor/bin/init.qcom.svi.off.sh
 vendor/bin/init.qcom.svi.sh
 vendor/bin/oemowninfo
@@ -563,7 +561,6 @@ vendor/bin/cnss-daemon
 vendor/bin/diag-router
 vendor/bin/hexlpservice
 vendor/bin/hw/vendor.qti.hardware.vibrator.service:vendor/bin/hw/vendor.qti.hardware.vibrator.service-lenovo
-vendor/bin/init.qti.qcv.sh
 vendor/bin/loadalgo
 vendor/bin/nvram_cc
 vendor/bin/port-bridge
