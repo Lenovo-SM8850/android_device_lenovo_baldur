@@ -478,7 +478,6 @@ vendor/bin/hw/vendor.qti.MemHal-service
 vendor/bin/init.qcom.post_boot.sh
 vendor/bin/init.qcom.svi.off.sh
 vendor/bin/init.qcom.svi.sh
-vendor/bin/init.qti.kernel.debug-canoe.sh
 vendor/bin/oemowninfo
 vendor/bin/profile_config_service.sh
 vendor/bin/qwesd
@@ -564,8 +563,6 @@ vendor/bin/cnss-daemon
 vendor/bin/diag-router
 vendor/bin/hexlpservice
 vendor/bin/hw/vendor.qti.hardware.vibrator.service:vendor/bin/hw/vendor.qti.hardware.vibrator.service-lenovo
-vendor/bin/init.qti.kernel.debug.sh
-vendor/bin/init.qti.kernel.early_debug.sh
 vendor/bin/init.qti.qcv.sh
 vendor/bin/loadalgo
 vendor/bin/nvram_cc
