@@ -376,9 +376,6 @@ vendor/lib64/liboffscreenpoweroptfeature.so
 vendor/lib64/libpsmoptfeature.so
 vendor/lib64/libqape_oem_ext.so
 
-# Sensor
-vendor/bin/sscrpcd
-
 # Sensors
 vendor/lib64/libQshSession.so
 vendor/lib64/sensors.qsh.so
