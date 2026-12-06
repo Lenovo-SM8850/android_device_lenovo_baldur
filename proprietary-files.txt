@@ -286,9 +286,6 @@ vendor/firmware/vpu40_2v_v1.mbn
 # Widevine DRM
 vendor/lib64/liboemcrypto.so
 
-# GPU
-vendor/etc/permissions/android.software.vulkan.deqp.level.xml
-
 # Init
 vendor/etc/init/hexlpservice.rc
 vendor/etc/init/lowi-server.rc
