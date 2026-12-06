@@ -267,9 +267,6 @@ vendor/firmware/vpu40_1v.mbn
 vendor/firmware/vpu40_2v.mbn
 vendor/firmware/vpu40_2v_v1.mbn
 
-# GPU
-vendor/etc/permissions/android.software.vulkan.deqp.level.xml
-
 # Init
 vendor/etc/init/hexlpservice.rc
 vendor/etc/init/lowi-server.rc
