@@ -461,5 +461,4 @@ vendor/lib64/libvmfilexfer.so
 vendor/bin/wfdhdcphalservice
 
 # WLAN
-vendor/etc/wifi/kiwi_v2/WCNSS_qcom_cfg.ini
 vendor/etc/wifi/vendor_cmd.xml
