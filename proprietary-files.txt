@@ -434,7 +434,6 @@ vendor/bin/avf_qcvm_manager
 vendor/bin/cnss-daemon
 vendor/bin/diag-router
 vendor/bin/hexlpservice
-vendor/bin/hw/vendor.qti.hardware.vibrator.service:vendor/bin/hw/vendor.qti.hardware.vibrator.service-lenovo
 vendor/bin/nvram_cc
 vendor/bin/port-bridge
 vendor/bin/sec_nvm
@@ -442,7 +441,6 @@ vendor/bin/shsusrd
 vendor/bin/spdaemon
 vendor/bin/wifi_qos_daemon
 vendor/bin/xtwifi-client
-vendor/etc/init/vendor.qti.hardware.vibrator.service.rc:vendor/etc/init/vendor.qti.hardware.vibrator.service-lenovo.rc
 vendor/etc/init/vendor.qti.qspmhal-service.rc
 vendor/etc/mmi/layout/main.xml
 vendor/etc/wifi/peach_v2/WCNSS_qcom_cfg.ini
