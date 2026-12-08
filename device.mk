@@ -51,10 +51,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/input/NVTCapacitivePen.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/NVTCapacitivePen.idc
 
-# Power
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/power/powerhint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.xml
-
 # Recovery
 # Recovery touch loads Novatek firmware through ueventd.
 PRODUCT_COPY_FILES += \
