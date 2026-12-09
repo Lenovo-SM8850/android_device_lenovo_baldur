@@ -14,6 +14,10 @@ TARGET_OTA_ASSERT_DEVICE := baldur,TB323FU
 # Bootloader
 TARGET_BOOTLOADER_BOARD_NAME := baldur_prc_wifi
 
+# Camera
+include device/lenovo/zuicamera/BoardConfig.mk
+include vendor/lenovo/zuicamera/baldur/BoardConfigVendor.mk
+
 # Display
 TARGET_SCREEN_DENSITY := 440
 
