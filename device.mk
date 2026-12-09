@@ -20,6 +20,10 @@ PRODUCT_COPY_FILES += \
 
 $(call soong_config_set_bool,lenovoaudio,speaker_default_devices,true)
 
+# Camera
+$(call inherit-product, device/lenovo/zuicamera/device.mk)
+$(call inherit-product, vendor/lenovo/zuicamera/baldur/baldur-vendor.mk)
+
 # Display
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/clstc_config_library.xml:$(TARGET_COPY_OUT_VENDOR)/etc/clstc_config_library.xml \

@@ -2,5 +2,9 @@
   {
     "repository": "android_device_lenovo_sm8850-common",
     "target_path": "device/lenovo/sm8850-common"
+  },
+  {
+    "repository": "android_device_lenovo_zuicamera",
+    "target_path": "device/lenovo/zuicamera"
   }
 ]

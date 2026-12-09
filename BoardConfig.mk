@@ -11,6 +11,10 @@ include device/lenovo/sm8850-common/BoardConfigCommon.mk
 # Assert
 TARGET_OTA_ASSERT_DEVICE := baldur,TB323FU
 
+# Camera
+include device/lenovo/zuicamera/BoardConfig.mk
+include vendor/lenovo/zuicamera/baldur/BoardConfigVendor.mk
+
 # Display
 TARGET_SCREEN_DENSITY := 440
 
