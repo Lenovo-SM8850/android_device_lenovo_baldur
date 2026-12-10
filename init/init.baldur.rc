@@ -53,12 +53,6 @@ on property:vendor.display.lcd_density=640
 on property:sys.RemotelyProvisionedKey.fetch.completed=1
     setprop ro.odm.lenovo.attestationkey ${sys.RemotelyProvisionedKey.fetch.completed}
 
-service profile_config_service /vendor/bin/profile_config_service.sh
-     user root
-     group root
-     disabled
-     oneshot
-
 on property:ro.build.type=user
     setprop persist.vendor.ssr.restart_level ALL_ENABLE
 

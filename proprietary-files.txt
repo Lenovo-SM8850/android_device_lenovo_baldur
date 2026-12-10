@@ -337,7 +337,6 @@ vendor/etc/ssg/ta_config.json
 vendor/etc/seccomp_policy/qwesd@2.0.policy
 
 # Platform runtime
-vendor/bin/profile_config_service.sh
 vendor/bin/qwesd
 vendor/lib64/libmfGhostDetection.so
 vendor/lib64/libqpt.so
