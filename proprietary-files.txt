@@ -4,6 +4,9 @@
 # Audio
 vendor/etc/acdbdata/canoe_qrd/QRD_acdb_cal.acdb
 vendor/etc/acdbdata/canoe_qrd/QRD_workspaceFileXml.qwsp
+vendor/etc/acdbdata/nn_ns_models/fai__2.9.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.3.0_enpuv6.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__4.8.14_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__19.0.1_1.0__eai_5.6.0_enpuv6.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__8.0.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.3.0_enpuv6.pmd
 vendor/lib64/btaudio_offload_if.so
 vendor/lib64/soundfx/libswdapaidl.so;DISABLE_DEPS
 vendor/lib64/soundfx/libswgamedapaidl.so
