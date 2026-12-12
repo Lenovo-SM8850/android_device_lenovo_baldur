@@ -379,7 +379,6 @@ vendor/etc/sensors/config/kaanapali_mmc56x3x_0.json
 vendor/etc/sensors/config/kaanapali_qmc630x_0.json
 vendor/etc/sensors/config/kaanapali_stk3acx_0.json
 vendor/etc/sensors/config/kaanapali_sx932x_0.json
-vendor/etc/sensors/config/kaanapali_tmd3765_0.json
 
 # SmartPA calibration
 vendor/firmware/aw882xx_acf.bin
