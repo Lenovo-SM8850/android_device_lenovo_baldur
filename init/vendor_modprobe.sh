@@ -79,7 +79,7 @@ for dir in ${POSSIBLE_DIRS}; do
 
     # Try loading the first module
     if ! "${MODPROBE}" -b -s -d "${dir}" -a "${first_module}" >/dev/null 2>&1; then
-        # If canary fails, this directory is likely incompatible. Skip.
+        echo "Cannot load ${first_module} from ${dir}" >&2
         continue
     fi
 
@@ -88,10 +88,14 @@ for dir in ${POSSIBLE_DIRS}; do
     # We allow modprobe to handle any remaining duplicates.
     get_modules \
         | sed '1d' \
-        | xargs ${XARGS_OPTS} -n 32 "${MODPROBE}" -b -d "${dir}" -a >/dev/null 2>&1
+        | xargs ${XARGS_OPTS} -r -n 32 "${MODPROBE}" -b -d "${dir}" -a >/dev/null || {
+            echo "Failed to load vendor modules from ${dir}" >&2
+            exit 1
+        }
 
     setprop vendor.all.modules.ready 1
-    exit 0
+    exit $?
 done
 
+echo "No usable vendor module list in ${POSSIBLE_DIRS}" >&2
 exit 1
