@@ -347,7 +347,6 @@ vendor/lib64/libqpt.so
 # Power and perf
 vendor/lib64/liboffscreenpoweroptfeature.so
 vendor/lib64/libpsmoptfeature.so
-vendor/lib64/libqape_oem_ext.so
 
 # QAPE
 vendor/etc/seccomp_policy/qsap_qapeservice.policy
