@@ -342,7 +342,6 @@ vendor/etc/seccomp_policy/qwesd@2.0.policy
 # Platform runtime
 vendor/bin/qwesd
 vendor/lib64/libmfGhostDetection.so
-vendor/lib64/libqpt.so
 
 # Power and perf
 vendor/lib64/liboffscreenpoweroptfeature.so
