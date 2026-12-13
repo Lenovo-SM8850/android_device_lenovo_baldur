@@ -345,7 +345,6 @@ vendor/lib64/libmfGhostDetection.so
 vendor/lib64/libqpt.so
 
 # Power and perf
-vendor/bin/hw/android.hardware.powerstats-service.qti
 vendor/lib64/liboffscreenpoweroptfeature.so
 vendor/lib64/libpsmoptfeature.so
 vendor/lib64/libqape_oem_ext.so
