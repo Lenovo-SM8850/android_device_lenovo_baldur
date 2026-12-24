@@ -46,6 +46,9 @@ on boot
     chown system system /sys/class/remoteproc/remoteproc3/recovery
     chmod 0664 /sys/class/remoteproc/remoteproc3/recovery
     write /sys/class/remoteproc/remoteproc3/recovery enabled
+    # Allow large socket buffers for fast Wi-Fi transfers
+    write /proc/sys/net/core/rmem_max 16777216
+    write /proc/sys/net/core/wmem_max 8388608
 
 on property:vendor.display.lcd_density=640
     setprop dalvik.vm.heapgrowthlimit 256m
