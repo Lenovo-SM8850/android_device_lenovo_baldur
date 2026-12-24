@@ -54,8 +54,7 @@ PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += $(LOCAL_PATH)/overlay-lineage
 
 PRODUCT_PACKAGES += \
     FrameworksResOverlayBaldur \
-    FrameworksResTargetBaldur \
-    NexusLauncherResOverlayBaldur
+    FrameworksResTargetBaldur
 
 # Pen
 PRODUCT_PACKAGES += \
