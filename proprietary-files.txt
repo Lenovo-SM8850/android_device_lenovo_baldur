@@ -422,7 +422,6 @@ vendor/bin/sec_nvm
 vendor/bin/shsusrd
 vendor/bin/spdaemon
 vendor/bin/wifi_qos_daemon
-vendor/bin/xtwifi-client
 vendor/etc/mmi/layout/main.xml
 vendor/etc/wifi/peach_v2/WCNSS_qcom_cfg.ini
 vendor/lib64/hw/qc_bcs_lib.so
