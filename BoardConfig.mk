@@ -11,6 +11,9 @@ include device/lenovo/sm8850-common/BoardConfigCommon.mk
 # Assert
 TARGET_OTA_ASSERT_DEVICE := baldur,TB323FU
 
+# Bootloader
+TARGET_BOOTLOADER_BOARD_NAME := baldur_prc_wifi
+
 # Display
 TARGET_SCREEN_DENSITY := 440
 
