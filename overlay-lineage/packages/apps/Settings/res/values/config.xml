@@ -7,4 +7,7 @@
          system/etc/deviceinfo/device_image.png from
          baldur (TB323FU_CN_OPEN_USER_Q00037.0_A17_ZUXOS_2.5.10.055_ST_261102). -->
     <string name="config_deviceImageDrawable" translatable="false">baldur</string>
+
+    <!-- The LCD backlight stays lit behind black pixels, so Smart Pixels saves no power. -->
+    <bool name="config_showSmartPixels">false</bool>
 </resources>
