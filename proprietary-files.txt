@@ -20,9 +20,7 @@ vendor/lib64/hw/android.hardware.bluetooth.ranging@aidl-impl-qti.so
 vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@aidl-impl.so
 
 # Camera
-vendor/firmware/CAMERA_ICP.elf
 vendor/firmware/CAMERA_ICP.mbn
-vendor/firmware/CAMERA_ICP_1.elf
 vendor/firmware/CAMERA_ICP_1.mbn
 vendor/lib64/camera/com.qti.sensor.gc08a8_sunwin_front.so
 vendor/lib64/camera/com.qti.sensor.s5kjns_qtech_main.so
@@ -266,9 +264,7 @@ vendor/firmware/arcface_ta.mdt
 # Firmware
 vendor/firmware/evass.mbn
 vendor/firmware/gen80200_zap.mbn
-vendor/firmware/vpu40_1v.mbn
 vendor/firmware/vpu40_2v.mbn
-vendor/firmware/vpu40_2v_v1.mbn
 
 # Init
 vendor/etc/init/hexlpservice.rc
@@ -305,9 +301,6 @@ vendor/etc/media_codecs_canoe_v2_vendor.xml
 vendor/etc/media_codecs_performance_canoe_sku3_vendor.xml
 vendor/etc/media_codecs_performance_canoe_v2_vendor.xml
 
-# Modem
-vendor/etc/permissions/noRil/apq_excluded_telephony_features.xml
-
 # Neural
 vendor/lib/rfsa/adsp/libQnnHtpV81.so
 vendor/lib/rfsa/adsp/libQnnHtpV81Skel.so
@@ -316,12 +309,10 @@ vendor/lib64/libQnnGpu.so
 vendor/lib64/libQnnHtp.so
 vendor/lib64/libQnnHtpPrepare.so
 vendor/lib64/libQnnHtpV81Stub.so
-vendor/lib64/libQnnNetRunDirectV81Skel.so
 vendor/lib64/libqfdservice.so
 vendor/lib64/rfs/dsp/libnsp_ipc_cdsp_skel.so
 vendor/lib64/rfs/dsp/libnspextensioncopyprovider.so
 vendor/lib64/rfs/dsp/libnspextensiongenericqnnprovider.so
-vendor/lib64/rfs/dsp/libnspextensionsuperresolutionprovider.so
 vendor/lib64/rfs/dsp/libsvdsp.so
 
 # Performance
