@@ -32,8 +32,6 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$
     fsa4480_sub_i2c.ko)
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),phy-generic.ko,\
     usb_f_rndis.ko)
-BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),cnss2.ko,\
-    wonder.ko)
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),wcd938x_dlkm.ko,\
     spk_id_dlkm.ko)
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),btpower.ko,\
