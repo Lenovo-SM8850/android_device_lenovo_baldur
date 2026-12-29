@@ -413,8 +413,6 @@ vendor/lib64/hw/qc_bcs_lib.so
 vendor/lib64/libdisp-aba.so
 vendor/lib64/libeai_fixed.so
 vendor/lib64/libeai_float.so
-vendor/lib64/libsession_compress_config.so
-vendor/lib64/libsession_voice_config.so
 vendor/lib64/libstream_compress.so
 vendor/lib64/libvmfilexfer.so
 
