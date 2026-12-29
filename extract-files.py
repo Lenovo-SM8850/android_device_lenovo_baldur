@@ -35,6 +35,9 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/bin/hw/android.hardware.bluetooth@aidl-service-qti': blob_fixup()
         .remove_needed('vendor.qti.hardware.fm@1.0.so')
         .remove_needed('libqmi.so'),
+    'vendor/lib64/hw/camera.qcom.core.so': blob_fixup()
+        .patch_file('blob-patches/camera.qcom.core.py')
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-v36.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
