@@ -38,6 +38,9 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/hw/camera.qcom.core.so': blob_fixup()
         .patch_file('blob-patches/camera.qcom.core.py')
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v36.so'),
+    # Rows without the panel's 165 Hz fail or fall back to the default row.
+    'vendor/etc/perf/perfboostsconfig.xml': blob_fixup()
+        .regex_replace(r'(Fps="[^"]*\b144)\b', r'\1, 165'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
