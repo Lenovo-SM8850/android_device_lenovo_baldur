@@ -3,6 +3,20 @@ ro.product.device_for_attestation=TB323FU
 ro.product.model_for_attestation=TB323FU
 ro.product.name_for_attestation=TB323FU
 
+# Build identity
+ro.build.display.id=TB323FU_CN_OPEN_USER_Q00037.0_A17_ZUXOS_2.5.10.084_ST_261119
+ro.bootimage.build.version.incremental=89
+ro.odm.build.id=BQ2A.260402.002-BP2A.250705.008
+ro.odm.build.version.incremental=89
+ro.system.build.version.incremental=89
+ro.system_dlkm.build.id=BQ2A.260402.002-BP2A.250705.008
+ro.system_dlkm.build.version.incremental=89
+ro.system_ext.build.version.incremental=89
+ro.vendor.build.id=BQ2A.260402.002-BP2A.250705.008
+ro.vendor.build.version.incremental=89
+ro.vendor_dlkm.build.id=BQ2A.260402.002-BP2A.250705.008
+ro.vendor_dlkm.build.version.incremental=89
+
 # Device name
 ro.product.marketname=Lenovo Legion Tab (8.8",5)
 
